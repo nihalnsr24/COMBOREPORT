@@ -45,7 +45,8 @@ public class EmailSend {
 		// properties.put("mail.smtp.host", "smtp.emailsrvr.com");
 		
 		
-	    properties.put("mail.smtp.host", "smtp.altruistindia.nsfleximail.com");
+	    //properties.put("mail.smtp.host", "smtp.altruistindia.nsfleximail.com");
+				properties.put("mail.smtp.host", "smtp3.altruistindia.com");
 		  properties.put("mail.smtp.socketFactory.port", "25");
 	      properties.put("mail.smtp.auth", "true");
 		  properties.put("mail.smtp.port", "25");
@@ -173,3 +174,4 @@ public class EmailSend {
 
 
 }
+
